@@ -38,4 +38,9 @@
       <Filter>resource</Filter>
     </ResourceCompile>
   </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\Resources\home_bg.png">
+      <Filter>resource</Filter>
+    </Image>
+  </ItemGroup>
 </Project>
